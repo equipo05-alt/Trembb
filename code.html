@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface-variant": "#bacbbf", "on-tertiary": "#1000a9", "on-secondary-container": "#00374d", "on-secondary": "#00354a", "surface-container-high": "#282a2d", "primary-container": "#00e5a3", "on-secondary-fixed-variant": "#004c69", "secondary-fixed": "#c4e7ff", "tertiary-container": "#c4c5ff", "on-secondary-fixed": "#001e2c", "secondary": "#7bd0ff", "surface-container-low": "#1a1c1f", "primary": "#6effc3", "surface-variant": "#333538", "inverse-surface": "#e2e2e6", "tertiary": "#e5e3ff", "on-background": "#e2e2e6", "outline": "#84958a", "primary-fixed": "#43ffbb", "on-primary-container": "#006143", "error-container": "#93000a", "surface-container-lowest": "#0c0e11", "on-primary-fixed": "#002114", "tertiary-fixed-dim": "#c0c1ff", "on-primary": "#003825", "on-error-container": "#ffdad6", "background": "#111317", "surface-tint": "#00e2a0", "on-surface": "#e2e2e6", "surface-dim": "#111317", "inverse-on-surface": "#2f3034", "tertiary-fixed": "#e1e0ff", "surface": "#111317", "on-primary-fixed-variant": "#005138", "on-tertiary-fixed": "#07006c", "secondary-fixed-dim": "#7bd0ff", "error": "#ffb4ab", "on-error": "#690005", "on-tertiary-container": "#3e3fcc", "on-tertiary-fixed-variant": "#2f2ebe", "primary-fixed-dim": "#00e2a0", "inverse-primary": "#006c4b", "secondary-container": "#00a6e0", "surface-bright": "#37393d", "surface-container": "#1e2023", "surface-container-highest": "#333538", "outline-variant": "#3b4a42" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "space-sm": "0.5rem", "margin": "1.25rem", "space-xl": "2rem", "space-md": "1rem", "gutter": "1rem", "space-xs": "0.25rem", "space-lg": "1.5rem" }, fontFamily: { "telemetry-lg": ["JetBrains Mono"], "headline-md": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "display-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "display-lg-mobile": ["Plus Jakarta Sans"], "telemetry-sm": ["JetBrains Mono"], "body-md": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"] }, fontSize: { "telemetry-lg": ["15px", { lineHeight: "20px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-md": ["20px", { lineHeight: "26px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "display-lg": ["40px", { lineHeight: "48px", letterSpacing: "-0.03em", fontWeight: "800" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "display-lg-mobile": ["30px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "800" }], "telemetry-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "500" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "headline-lg": ["26px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "700" }], "label-md": ["13px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "600" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#111317;color:#e2e2e6;-webkit-tap-highlight-color:transparent;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.12)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="ScanLens Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrACIDZIbXFsvhbL0adMhtiBf2a1OHtsprXt92Nd5-vfvuuUp-Gmw8VYufLVOUGr6mSaQh-96vXySEEhMk4Uf2U15izRsNRkBiTBVY6B8nqiuoUm7IRprcFGBu52omz17nbPUNa-891jLEadgORNWsqJouQJrc0NJssn-kfwN_QOl9sJ0D4aEqwtLxL4sVJeL2mZVphPIohRi3ZrE9nnmimVoFjNNNcG4l0zVvg6rMhe"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-on-surface leading-none">ScanLens</span><span class="font-telemetry-sm text-telemetry-sm text-primary uppercase tracking-wider">Scanner Vision</span></div></div><div class="flex items-center gap-space-sm"><button aria-label="Búsqueda global" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors rounded-full"><span class="material-symbols-outlined text-[22px]">search</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col flex-1 relative w-full pt-16 pb-24 bg-surface text-on-surface min-h-screen"><div class="flex flex-col w-full relative select-none overflow-hidden pb-4">
+<!-- Simulated Live Viewfinder Canvas Container -->
+<div class="relative w-full h-[620px] rounded-3xl overflow-hidden bg-surface-container-lowest shadow-2xl flex flex-col justify-between p-margin-mobile">
+<!-- Camera Feed Background Layer with Vintage Camera Sample -->
+<div class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-700 scale-100" id="preview-bg" data-alt="A vintage black mechanical 35mm rangefinder camera with brass patina on a rustic natural wooden workbench, soft cinematic warm window sunlight, high detail lens elements and leather strap" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAXlfTvHKIx149lRj2ASHT8qCW9pa4RI7L_vNf61y3U-1SEG6x8Q4LV5e3jw8Kuby8oTjZR5l9wf1Qplu0YPzqG8bPRweqKATrEDiOsiKrY8I_ZjZwUeR1Mw5T09aNwdlnBkele4PK34yHjIwEnbVEP9scmWRLyz04QTiXbGJiSW-_R9umFAHgtXZFZZ6eXcn_byoYfQH3mVb7s3jPR8W2CUN1-kPkXA2-KDcg9XRE')"></div>
+<!-- Live Device Camera Video Layer -->
+<video autoplay class="hidden absolute inset-0 z-0 w-full h-full object-cover transition-transform duration-500 scale-100" id="camera-video" muted playsinline></video>
+<!-- Capture Flash Feedback Layer -->
+<div class="pointer-events-none absolute inset-0 z-10 bg-white opacity-0 transition-opacity duration-150" id="capture-flash"></div>
+<!-- Dark Vignette and HUD Matrix Grid Overlays -->
+<div class="absolute inset-0 z-0 pointer-events-none bg-gradient-to-b from-surface-container-lowest/80 via-transparent to-surface-container-lowest/90"></div>
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none" id="hud-matrix-grid" style="background-size: 24px 24px; background-image: radial-gradient(circle, #6effc3 1px, transparent 1px);"></div>
+<!-- Top HUD Utility Controls -->
+<div class="relative z-20 flex flex-col gap-space-sm w-full">
+<!-- Top Action Row -->
+<div class="flex items-center justify-between">
+<!-- Flash Selector -->
+<button aria-label="Control de flash" class="w-12 h-12 rounded-full bg-surface-container-lowest/70 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-all active:scale-95 shadow-lg" id="flash-toggle">
+<span class="material-symbols-outlined text-[20px] text-primary" id="flash-icon">flash_auto</span>
+</button>
+<!-- Ambient Optical Status Indicator -->
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-lowest/75 backdrop-blur-md shadow-md">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping" id="camera-status-dot"></span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface uppercase tracking-wider" id="camera-status-label">AF-C 60 FPS • 4K</span>
+</div>
+<!-- Camera Switch / History Shortcut -->
+<div class="flex items-center gap-2">
+<button aria-label="Cambiar cámara" class="hidden w-12 h-12 rounded-full bg-surface-container-lowest/70 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-all active:scale-95 shadow-lg" id="switch-camera-btn">
+<span class="material-symbols-outlined text-[20px]">flip_camera_ios</span>
+</button>
+<div class="relative">
+<button aria-label="Abrir historial" class="w-12 h-12 rounded-full bg-surface-container-lowest/70 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-all active:scale-95 shadow-lg" id="history-hud-btn" type="button">
+<span class="material-symbols-outlined text-[22px]">history</span>
+</button>
+<span class="hidden absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-primary text-on-primary font-telemetry-sm text-[10px] font-bold items-center justify-center shadow-md" id="history-hud-badge">0</span>
+</div>
+</div>
+</div>
+<!-- Vision Mode Segmented Pills -->
+<div class="flex items-center justify-center gap-1.5 p-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md mx-auto max-w-xs shadow-inner" id="vision-mode-group">
+<button class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-body-sm font-semibold transition-all shadow-sm flex items-center gap-1" data-vision-mode="Identificar" type="button">
+<span class="material-symbols-outlined text-[15px]">auto_awesome</span>
+<span>Identificar</span>
+</button>
+<button class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-body-sm transition-all" data-vision-mode="Medir" type="button">
+          Medir
+        </button>
+<button class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-body-sm transition-all" data-vision-mode="Código/OCR" type="button">
+          Código/OCR
+        </button>
+</div>
+</div>
+<!-- Center Reticle & Dynamic Optical Tracking Target -->
+<div class="relative z-10 my-auto flex flex-col items-center justify-center">
+<!-- Target Bounding Box Framing the Camera -->
+<div class="relative w-64 h-56 flex items-center justify-center">
+<!-- Reticle Corners -->
+<div class="absolute -top-1 -left-1 w-6 h-6 border-t-2 border-l-2 border-primary rounded-tl-sm pointer-events-none drop-shadow-[0_0_8px_rgba(110,255,195,0.7)]"></div>
+<div class="absolute -top-1 -right-1 w-6 h-6 border-t-2 border-r-2 border-primary rounded-tr-sm pointer-events-none drop-shadow-[0_0_8px_rgba(110,255,195,0.7)]"></div>
+<div class="absolute -bottom-1 -left-1 w-6 h-6 border-b-2 border-l-2 border-primary rounded-bl-sm pointer-events-none drop-shadow-[0_0_8px_rgba(110,255,195,0.7)]"></div>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 border-b-2 border-r-2 border-primary rounded-br-sm pointer-events-none drop-shadow-[0_0_8px_rgba(110,255,195,0.7)]"></div>
+<!-- Scanning Sweep Horizontal Bar -->
+<div class="absolute inset-x-2 h-0.5 bg-gradient-to-r from-transparent via-primary to-transparent animate-[pulse_2s_infinite] shadow-[0_0_12px_#6effc3]"></div>
+<!-- Dynamic Live Tracking Metadata Tag -->
+<div class="absolute -top-7 left-1 flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container-lowest/90 backdrop-blur-md shadow-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-semibold tracking-wide">Cámara Telémetro 35mm</span>
+<span class="font-telemetry-sm text-[10px] text-primary bg-on-primary-container/40 px-1 py-0.5 rounded">98.4%</span>
+</div>
+<!-- Central Micro Crosshair -->
+<div class="w-6 h-6 flex items-center justify-center opacity-70 pointer-events-none">
+<span class="material-symbols-outlined text-primary text-[20px]">filter_center_focus</span>
+</div>
+<!-- Camera Permission Overlay Card -->
+<div class="hidden absolute inset-0 z-30 flex items-center justify-center p-2" id="camera-permission-card">
+<div class="w-full rounded-2xl bg-surface-container-low/95 backdrop-blur-xl p-4 shadow-2xl border border-outline-variant/40 flex flex-col items-center text-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]" id="permission-icon">videocam</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-md text-[15px] font-bold text-on-surface leading-tight" id="permission-title">Permitir acceso a la cámara</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug" id="permission-message">ScanLens necesita permiso para usar tu cámara y escanear en tiempo real.</p>
+</div>
+<div class="flex items-center gap-2 w-full pt-1">
+<button class="flex-1 h-9 px-3 rounded-xl bg-primary text-on-primary font-label-md text-body-sm font-semibold hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-1.5 shadow-md" id="request-camera-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+<span id="request-camera-btn-label">Permitir cámara</span>
+</button>
+<button class="h-9 px-3 rounded-xl bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-body-sm transition-all active:scale-95" id="dismiss-camera-btn" type="button">
+                  Vista previa
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Realtime Environmental Guidance Indicator -->
+<button class="mt-4 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/60 backdrop-blur-sm hover:bg-surface-container-lowest/80 transition-colors" id="guidance-btn" type="button">
+<span class="material-symbols-outlined text-primary text-[14px]" id="guidance-icon">wb_sunny</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="guidance-text">Luz óptima • Enfoque automático activo</span>
+</button>
+<!-- Dedicated Capture Frame Action Button -->
+<button aria-label="Capturar fotograma de la cámara" class="mt-3 h-10 px-4 rounded-full bg-primary text-on-primary font-label-md text-body-sm font-semibold shadow-lg hover:brightness-110 active:scale-95 transition-all flex items-center gap-2" id="capture-frame-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span>Capturar fotograma</span>
+</button>
+</div>
+<!-- Floating Live Detection Quick Sheet Pill -->
+<div class="relative z-20 w-full mb-1">
+<div class="w-full bg-surface-container-low/95 backdrop-blur-xl p-3.5 rounded-2xl shadow-xl flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-primary-container/20 flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">photo_camera</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-md text-[14px] leading-tight text-on-surface font-bold truncate">Leica M3 Vintage (1954)</span>
+<span class="inline-flex items-center px-1.5 py-0.2 bg-primary/20 text-primary font-telemetry-sm text-[10px] rounded font-medium shrink-0">98.4%</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Alemania • Lente Summicron 50mm f/2</span>
+</div>
+</div>
+<button aria-label="Examinar espécimen detallado" class="h-9 px-3 rounded-xl bg-surface-container-high hover:bg-surface-bright text-primary font-label-md text-body-sm flex items-center gap-1 shrink-0 transition-transform active:scale-95 shadow-sm">
+<span>Detalles</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bottom Floating Control Dock -->
+<div class="w-full mt-3 px-margin-mobile flex items-center justify-between">
+<!-- Recent Scan Library Thumbnail -->
+<button aria-label="Abrir galería de capturas previas" class="group relative flex flex-col items-center gap-1.5 focus:outline-none" id="recent-captures-btn" type="button">
+<div class="relative w-14 h-14 rounded-2xl overflow-hidden bg-surface-container-high p-0.5 shadow-md group-active:scale-95 transition-all">
+<img alt="Captura reciente" class="w-full h-full object-cover rounded-[14px]" id="recent-thumb" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHuZ1i6EdAnpmwm43G-1r4GAXt2nBWXoNAV0m7RmnwNrgj9E6fzXhlPPlC064cU6__KHq_BbqTng3FQsPFOaQC1CQ6i-rDQNJ794A-I-brMGL6HdFd0n9shJpnQk0ZSUrYQEJPOzBh1-JQw32szMl_7xjYjxGz3XV46HL31Qfmj_Yr4ZOzc8VPXJljW8RbBlxigZvThk3zQ_WlgYI2BB_hCjF9bV8x0UTsgD3JuPE"/>
+</div>
+<span class="hidden absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-primary text-on-primary font-telemetry-sm text-[10px] font-bold items-center justify-center shadow-md" id="capture-count-badge">0</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant group-hover:text-on-surface tracking-wider">RECIENTES</span>
+</button>
+<!-- Master Shutter / Neural Analyze Button -->
+<div class="flex flex-col items-center gap-1">
+<button aria-label="Capturar e identificar objeto" class="relative w-20 h-20 rounded-full flex items-center justify-center p-1 group focus:outline-none active:scale-90 transition-transform" id="shutter-btn">
+<!-- Outer Concentric Guide Ring -->
+<div class="absolute inset-0 rounded-full bg-surface-container-high shadow-lg"></div>
+<div class="absolute inset-1 rounded-full bg-surface-container-lowest"></div>
+<!-- Inner Glowing Trigger Core -->
+<div class="relative w-14 h-14 rounded-full bg-primary flex items-center justify-center shadow-[0_0_16px_rgba(110,255,195,0.6)] group-hover:shadow-[0_0_24px_rgba(110,255,195,0.9)] transition-all">
+<span class="material-symbols-outlined text-on-primary text-[28px] group-hover:scale-110 transition-transform">center_focus_strong</span>
+</div>
+</button>
+<span class="font-telemetry-sm text-telemetry-sm text-primary tracking-widest font-semibold uppercase">ESCANEAR</span>
+</div>
+<!-- Zoom Range Optical Toggle -->
+<div class="flex flex-col items-center gap-1.5">
+<div class="flex items-center gap-1 bg-surface-container-high/90 backdrop-blur-md p-1 rounded-2xl shadow-md">
+<button class="w-9 h-9 rounded-xl font-telemetry-sm text-telemetry-sm font-semibold bg-surface text-primary shadow-sm flex items-center justify-center transition-all" id="zoom-1x">
+          1x
+        </button>
+<button class="w-9 h-9 rounded-xl font-telemetry-sm text-telemetry-sm font-semibold text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-all" id="zoom-2x">
+          2x
+        </button>
+<button aria-label="Modo macro" class="w-9 h-9 rounded-xl text-on-surface-variant hover:text-primary flex items-center justify-center transition-all" id="zoom-macro">
+<span class="material-symbols-outlined text-[18px]">macro_auto</span>
+</button>
+</div>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant tracking-wider">ÓPTICA</span>
+</div>
+</div>
+<!-- Scan History Drawer -->
+<div class="hidden fixed inset-0 z-50 bg-surface-container-lowest/80 backdrop-blur-md flex items-end justify-center" id="captures-drawer">
+<div class="w-full max-w-md bg-surface-container-low rounded-t-3xl p-4 pb-24 shadow-2xl border-t border-outline-variant/40 max-h-[82vh] flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">history</span>
+<h3 class="font-headline-md text-[16px] font-bold text-on-surface" id="history-drawer-title">Historial de escaneos</h3>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface-variant hover:text-error font-label-md text-body-sm transition-colors" id="clear-captures-btn" type="button">Limpiar</button>
+<button aria-label="Cerrar historial" class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="close-captures-drawer" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-2 overflow-y-auto pr-1" id="captures-list">
+<p class="text-center font-body-sm text-on-surface-variant py-6">Aún no hay escaneos guardados en el historial.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- System Settings Drawer -->
+<div class="hidden fixed inset-0 z-50 bg-surface-container-lowest/80 backdrop-blur-md flex items-end justify-center" id="settings-drawer">
+<div class="w-full max-w-md bg-surface-container-low rounded-t-3xl p-4 pb-24 shadow-2xl border-t border-outline-variant/40 max-h-[82vh] flex flex-col gap-3.5 overflow-y-auto">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">tune</span>
+<h3 class="font-headline-md text-[16px] font-bold text-on-surface">Ajustes del sistema</h3>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface-variant hover:text-primary font-label-md text-body-sm transition-colors" id="reset-settings-btn" type="button">Restablecer</button>
+<button aria-label="Cerrar ajustes" class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="close-settings-drawer" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Camera Permission Status Card -->
+<div class="p-3 rounded-2xl bg-surface-container-high/80 border border-outline-variant/30 flex items-center justify-between gap-3">
+<div class="flex flex-col gap-0.5 min-w-0">
+<span class="font-label-md text-body-md font-semibold text-on-surface">Permiso de cámara</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="settings-camera-status">Estado: Verificando...</span>
+</div>
+<button class="h-9 px-3 rounded-xl bg-primary text-on-primary font-label-md text-body-sm font-semibold hover:brightness-110 active:scale-95 transition-all shrink-0" id="settings-request-camera-btn" type="button">Activar</button>
+</div>
+<!-- Default Camera Lens -->
+<div class="p-3 rounded-2xl bg-surface-container-high/80 border border-outline-variant/30 flex items-center justify-between gap-3">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-body-md font-semibold text-on-surface">Cámara predeterminada</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lente inicial al abrir ScanLens</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest p-1 rounded-xl">
+<button class="px-2.5 py-1 rounded-lg font-label-md text-body-sm bg-primary text-on-primary font-semibold transition-all" data-setting-facing="environment" type="button">Trasera</button>
+<button class="px-2.5 py-1 rounded-lg font-label-md text-body-sm text-on-surface-variant hover:text-on-surface transition-all" data-setting-facing="user" type="button">Frontal</button>
+</div>
+</div>
+<!-- Capture Format -->
+<div class="p-3 rounded-2xl bg-surface-container-high/80 border border-outline-variant/30 flex items-center justify-between gap-3">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-body-md font-semibold text-on-surface">Calidad de captura</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Formato de fotograma guardado</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest p-1 rounded-xl">
+<button class="px-2.5 py-1 rounded-lg font-label-md text-body-sm bg-primary text-on-primary font-semibold transition-all" data-setting-format="png" type="button">Alta (PNG)</button>
+<button class="px-2.5 py-1 rounded-lg font-label-md text-body-sm text-on-surface-variant hover:text-on-surface transition-all" data-setting-format="jpeg" type="button">Ligera (JPG)</button>
+</div>
+</div>
+<!-- Toggle Switches -->
+<label class="p-3 rounded-2xl bg-surface-container-high/80 border border-outline-variant/30 flex items-center justify-between gap-3 cursor-pointer">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-body-md font-semibold text-on-surface">Cuadrícula HUD del visor</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mostrar matriz óptica de referencia</span>
+</div>
+<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer" id="setting-hud-grid" type="checkbox"/>
+</label>
+<label class="p-3 rounded-2xl bg-surface-container-high/80 border border-outline-variant/30 flex items-center justify-between gap-3 cursor-pointer">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-body-md font-semibold text-on-surface">Vibración háptica</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Respuesta táctil al escanear</span>
+</div>
+<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer" id="setting-haptics" type="checkbox"/>
+</label>
+<label class="p-3 rounded-2xl bg-surface-container-high/80 border border-outline-variant/30 flex items-center justify-between gap-3 cursor-pointer">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-body-md font-semibold text-on-surface">Guardar historial automáticamente</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Conservar escaneos en el navegador</span>
+</div>
+<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer" id="setting-autosave" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+<!-- Gallery & Recent Captures Drawer -->
+<div class="hidden fixed inset-0 z-50 bg-surface-container-lowest/80 backdrop-blur-md flex items-end justify-center" id="gallery-drawer">
+<div class="w-full max-w-md bg-surface-container-low rounded-t-3xl p-4 pb-24 shadow-2xl border-t border-outline-variant/40 max-h-[84vh] flex flex-col gap-3.5 overflow-y-auto">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">photo_library</span>
+<h3 class="font-headline-md text-[16px] font-bold text-on-surface">Recientes y Galería</h3>
+</div>
+<button aria-label="Cerrar galería" class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="close-gallery-drawer" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<input accept="image/*" class="hidden" id="gallery-file-input" type="file"/>
+<!-- Gallery Permission Prompt -->
+<div class="rounded-2xl bg-surface-container-high/80 border border-outline-variant/40 p-4 flex flex-col items-center text-center gap-3" id="gallery-permission-card">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">perm_media</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-md text-[15px] font-bold text-on-surface">Permitir acceso a la galería</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">ScanLens necesita permiso para acceder a tu galería de fotos y permitirte subir imágenes para escanear.</p>
+</div>
+<div class="flex items-center gap-2 w-full pt-1">
+<button class="flex-1 h-10 px-4 rounded-xl bg-primary text-on-primary font-label-md text-body-sm font-semibold hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-1.5 shadow-md" id="grant-gallery-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">add_photo_alternate</span>
+<span>Permitir y elegir imagen</span>
+</button>
+<button class="h-10 px-3 rounded-xl bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-body-sm transition-all" id="cancel-gallery-perm-btn" type="button">Cancelar</button>
+</div>
+</div>
+<!-- Gallery Workspace (Shown after permission granted) -->
+<div class="hidden flex flex-col gap-3" id="gallery-workspace">
+<button class="w-full p-4 rounded-2xl border-2 border-dashed border-primary/50 bg-primary-container/10 hover:bg-primary-container/20 transition-all flex flex-col items-center justify-center gap-1.5 text-center active:scale-[0.99]" id="upload-gallery-btn" type="button">
+<span class="material-symbols-outlined text-primary text-[28px]">upload_file</span>
+<span class="font-label-md text-body-md font-semibold text-on-surface">Subir imagen desde la galería</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Toca para seleccionar una foto (JPG, PNG, WebP)</span>
+</button>
+<!-- Uploaded Image Preview & Scan Action -->
+<div class="hidden rounded-2xl bg-surface-container-high/90 border border-outline-variant/40 p-3 flex flex-col gap-3" id="gallery-preview-box">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-lowest">
+<img alt="Vista previa de imagen subida" class="w-full h-full object-contain" id="gallery-preview-img" src=""/>
+</div>
+<div class="flex items-center justify-between gap-2">
+<div class="flex flex-col min-w-0">
+<span class="font-headline-md text-[13px] font-bold text-on-surface truncate" id="gallery-file-name">Imagen seleccionada</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary" id="gallery-file-meta">Lista para escanear</span>
+</div>
+<button class="h-8 px-2.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-body-sm shrink-0" id="change-gallery-image-btn" type="button">Cambiar</button>
+</div>
+<button class="w-full h-10 rounded-xl bg-primary text-on-primary font-label-md text-body-sm font-semibold hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-2 shadow-md" id="scan-gallery-image-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">center_focus_strong</span>
+<span>Escanear esta imagen</span>
+</button>
+</div>
+<!-- Recent Captures Grid -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant uppercase tracking-wider">Capturas recientes</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary" id="gallery-recent-count">0</span>
+</div>
+<div class="grid grid-cols-3 gap-2" id="gallery-recent-grid">
+<p class="col-span-3 text-center font-body-sm text-on-surface-variant py-4">Aún no hay imágenes recientes.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_16px_rgba(0,0,0,0.3)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center w-16 h-14 gap-1 transition-colors text-primary font-bold" data-path="scanner-vision" href="#" id="nav-scanner-btn"><span class="material-symbols-outlined text-[24px]">center_focus_strong</span><span class="font-label-md text-body-sm leading-none">Scanner</span></a><a class="flex flex-col items-center justify-center w-16 h-14 gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="historial-de-escaneos" href="#" id="nav-history-btn"><span class="material-symbols-outlined text-[24px]">history</span><span class="font-label-md text-body-sm leading-none">Historial</span></a><a class="flex flex-col items-center justify-center w-16 h-14 gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="colecciones" href="#"><span class="material-symbols-outlined text-[24px]">folder_special</span><span class="font-label-md text-body-sm leading-none">Colecciones</span></a><a class="flex flex-col items-center justify-center w-16 h-14 gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="ajustes-del-sistema" href="#" id="nav-settings-btn"><span class="material-symbols-outlined text-[24px]">tune</span><span class="font-label-md text-body-sm leading-none">Ajustes</span></a></div></nav>
+<!-- Interactive Quick-Inference Script -->
+<script>
+    (function() {
+      const STORAGE_KEY = 'scanlens_scan_history_v1';
+      const SETTINGS_KEY = 'scanlens_settings_v1';
+      const GALLERY_PERM_KEY = 'scanlens_gallery_permission_v1';
+
+      const videoEl = document.getElementById('camera-video');
+      const previewBg = document.getElementById('preview-bg');
+      const permissionCard = document.getElementById('camera-permission-card');
+      const permissionIcon = document.getElementById('permission-icon');
+      const permissionTitle = document.getElementById('permission-title');
+      const permissionMessage = document.getElementById('permission-message');
+      const requestCameraBtn = document.getElementById('request-camera-btn');
+      const requestCameraBtnLabel = document.getElementById('request-camera-btn-label');
+      const dismissCameraBtn = document.getElementById('dismiss-camera-btn');
+      const switchCameraBtn = document.getElementById('switch-camera-btn');
+      const statusDot = document.getElementById('camera-status-dot');
+      const statusLabel = document.getElementById('camera-status-label');
+      const guidanceBtn = document.getElementById('guidance-btn');
+      const guidanceIcon = document.getElementById('guidance-icon');
+      const guidanceText = document.getElementById('guidance-text');
+      const recentThumb = document.getElementById('recent-thumb');
+      const recentCapturesBtn = document.getElementById('recent-captures-btn');
+      const captureFrameBtn = document.getElementById('capture-frame-btn');
+      const captureFlash = document.getElementById('capture-flash');
+      const captureCountBadge = document.getElementById('capture-count-badge');
+      const historyHudBtn = document.getElementById('history-hud-btn');
+      const historyHudBadge = document.getElementById('history-hud-badge');
+      const navScannerBtn = document.getElementById('nav-scanner-btn');
+      const navHistoryBtn = document.getElementById('nav-history-btn');
+      const navSettingsBtn = document.getElementById('nav-settings-btn');
+      const capturesDrawer = document.getElementById('captures-drawer');
+      const historyDrawerTitle = document.getElementById('history-drawer-title');
+      const closeDrawerBtn = document.getElementById('close-captures-drawer');
+      const clearCapturesBtn = document.getElementById('clear-captures-btn');
+      const capturesList = document.getElementById('captures-list');
+      const settingsDrawer = document.getElementById('settings-drawer');
+      const closeSettingsBtn = document.getElementById('close-settings-drawer');
+      const resetSettingsBtn = document.getElementById('reset-settings-btn');
+      const settingsCameraStatus = document.getElementById('settings-camera-status');
+      const settingsRequestCameraBtn = document.getElementById('settings-request-camera-btn');
+      const hudMatrixGrid = document.getElementById('hud-matrix-grid');
+      const settingHudGrid = document.getElementById('setting-hud-grid');
+      const settingHaptics = document.getElementById('setting-haptics');
+      const settingAutosave = document.getElementById('setting-autosave');
+      const facingSettingButtons = Array.from(document.querySelectorAll('[data-setting-facing]'));
+      const formatSettingButtons = Array.from(document.querySelectorAll('[data-setting-format]'));
+      const visionModeButtons = Array.from(document.querySelectorAll('[data-vision-mode]'));
+      const galleryDrawer = document.getElementById('gallery-drawer');
+      const closeGalleryDrawerBtn = document.getElementById('close-gallery-drawer');
+      const galleryPermissionCard = document.getElementById('gallery-permission-card');
+      const grantGalleryBtn = document.getElementById('grant-gallery-btn');
+      const cancelGalleryPermBtn = document.getElementById('cancel-gallery-perm-btn');
+      const galleryWorkspace = document.getElementById('gallery-workspace');
+      const galleryFileInput = document.getElementById('gallery-file-input');
+      const uploadGalleryBtn = document.getElementById('upload-gallery-btn');
+      const galleryPreviewBox = document.getElementById('gallery-preview-box');
+      const galleryPreviewImg = document.getElementById('gallery-preview-img');
+      const galleryFileName = document.getElementById('gallery-file-name');
+      const galleryFileMeta = document.getElementById('gallery-file-meta');
+      const changeGalleryImageBtn = document.getElementById('change-gallery-image-btn');
+      const scanGalleryImageBtn = document.getElementById('scan-gallery-image-btn');
+      const galleryRecentGrid = document.getElementById('gallery-recent-grid');
+      const galleryRecentCount = document.getElementById('gallery-recent-count');
+
+      const defaultSettings = {
+        defaultFacingMode: 'environment',
+        captureFormat: 'png',
+        showHudGrid: true,
+        hapticsEnabled: true,
+        autoSaveHistory: true
+      };
+
+      // Application state for camera, gallery upload, scan history, settings, and captured frame data
+      const appState = {
+        cameraActive: false,
+        cameraUnavailable: false,
+        permissionDismissed: false,
+        galleryPermissionGranted: false,
+        galleryPreviewActive: false,
+        selectedGalleryImage: null,
+        facingMode: defaultSettings.defaultFacingMode,
+        zoomLevel: '1x',
+        flashMode: 'flash_auto',
+        visionMode: 'Identificar',
+        settings: Object.assign({}, defaultSettings),
+        latestCapturedImage: null,
+        capturedFrames: [],
+        scanHistory: []
+      };
+      window.appState = appState;
+
+      let activeStream = null;
+      let isRequesting = false;
+
+      function persistSettings() {
+        try {
+          localStorage.setItem(SETTINGS_KEY, JSON.stringify(appState.settings));
+        } catch (_) {}
+      }
+
+      function applySettingsToUI() {
+        if (hudMatrixGrid) {
+          if (appState.settings.showHudGrid) {
+            hudMatrixGrid.classList.remove('hidden');
+          } else {
+            hudMatrixGrid.classList.add('hidden');
+          }
+        }
+        if (settingHudGrid) settingHudGrid.checked = Boolean(appState.settings.showHudGrid);
+        if (settingHaptics) settingHaptics.checked = Boolean(appState.settings.hapticsEnabled);
+        if (settingAutosave) settingAutosave.checked = Boolean(appState.settings.autoSaveHistory);
+
+        facingSettingButtons.forEach((btn) => {
+          const val = btn.getAttribute('data-setting-facing');
+          if (val === appState.settings.defaultFacingMode) {
+            btn.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+            btn.classList.remove('text-on-surface-variant');
+          } else {
+            btn.classList.remove('bg-primary', 'text-on-primary', 'font-semibold');
+            btn.classList.add('text-on-surface-variant');
+          }
+        });
+
+        formatSettingButtons.forEach((btn) => {
+          const val = btn.getAttribute('data-setting-format');
+          if (val === appState.settings.captureFormat) {
+            btn.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+            btn.classList.remove('text-on-surface-variant');
+          } else {
+            btn.classList.remove('bg-primary', 'text-on-primary', 'font-semibold');
+            btn.classList.add('text-on-surface-variant');
+          }
+        });
+
+        if (settingsCameraStatus) {
+          if (appState.cameraActive) {
+            settingsCameraStatus.textContent = 'Estado: Activa (' + (appState.facingMode === 'user' ? 'Frontal' : 'Trasera') + ')';
+          } else if (appState.cameraUnavailable) {
+            settingsCameraStatus.textContent = 'Estado: Cámara no detectada';
+          } else {
+            settingsCameraStatus.textContent = 'Estado: Inactiva / Permiso pendiente';
+          }
+        }
+      }
+
+      function loadPersistedSettings() {
+        try {
+          const raw = localStorage.getItem(SETTINGS_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object') {
+              appState.settings = Object.assign({}, defaultSettings, parsed);
+              appState.facingMode = appState.settings.defaultFacingMode;
+            }
+          }
+        } catch (_) {
+          appState.settings = Object.assign({}, defaultSettings);
+        }
+        applySettingsToUI();
+      }
+
+      function persistHistory() {
+        const serializable = appState.scanHistory.map((item) => ({
+          id: item.id,
+          dataUrl: item.storageDataUrl || item.dataUrl,
+          width: item.width,
+          height: item.height,
+          zoomLevel: item.zoomLevel,
+          facingMode: item.facingMode,
+          visionMode: item.visionMode,
+          source: item.source,
+          timestamp: item.timestamp
+        }));
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(serializable));
+        } catch (_) {
+          // If localStorage quota is exceeded, trim oldest entries until it fits
+          while (serializable.length > 1) {
+            serializable.pop();
+            try {
+              localStorage.setItem(STORAGE_KEY, JSON.stringify(serializable));
+              break;
+            } catch (_) {}
+          }
+        }
+      }
+
+      function loadPersistedHistory() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            appState.scanHistory = parsed;
+            appState.capturedFrames = parsed.slice();
+            if (parsed.length > 0) {
+              appState.latestCapturedImage = parsed[0];
+              if (recentThumb && parsed[0].dataUrl) {
+                recentThumb.src = parsed[0].dataUrl;
+              }
+            }
+          }
+        } catch (_) {
+          appState.scanHistory = [];
+        }
+      }
+
+      function setActiveNavTab(tab) {
+        const tabs = [
+          { key: 'scanner', el: navScannerBtn },
+          { key: 'history', el: navHistoryBtn },
+          { key: 'settings', el: navSettingsBtn }
+        ];
+        tabs.forEach(({ key, el }) => {
+          if (!el) return;
+          if (key === tab) {
+            el.classList.add('text-primary', 'font-bold');
+            el.classList.remove('text-on-surface-variant');
+            el.setAttribute('aria-current', 'page');
+          } else {
+            el.classList.remove('text-primary', 'font-bold');
+            el.classList.add('text-on-surface-variant');
+            el.removeAttribute('aria-current');
+          }
+        });
+      }
+
+      function updateBadges(badgeEl, count) {
+        if (!badgeEl) return;
+        badgeEl.textContent = String(count);
+        if (count > 0) {
+          badgeEl.classList.remove('hidden');
+          badgeEl.classList.add('flex');
+        } else {
+          badgeEl.classList.add('hidden');
+          badgeEl.classList.remove('flex');
+        }
+      }
+
+      function stopActiveStream() {
+        if (activeStream) {
+          activeStream.getTracks().forEach((track) => track.stop());
+          activeStream = null;
+        }
+        appState.cameraActive = false;
+      }
+
+      function setCameraActiveUI(stream) {
+        activeStream = stream;
+        appState.cameraActive = true;
+        appState.cameraUnavailable = false;
+        if (videoEl) {
+          videoEl.srcObject = stream;
+          videoEl.classList.remove('hidden');
+        }
+        if (previewBg) {
+          previewBg.classList.add('hidden');
+        }
+        if (permissionCard) {
+          permissionCard.classList.add('hidden');
+        }
+        if (switchCameraBtn) {
+          switchCameraBtn.classList.remove('hidden');
+        }
+        if (statusDot) {
+          statusDot.classList.remove('bg-error');
+          statusDot.classList.add('bg-primary');
+        }
+        if (statusLabel) {
+          statusLabel.textContent = 'CÁMARA EN VIVO • 60 FPS';
+        }
+        if (guidanceIcon) {
+          guidanceIcon.textContent = 'videocam';
+        }
+        if (guidanceText) {
+          guidanceText.textContent = 'Cámara activa • Enfoque automático';
+        }
+        applySettingsToUI();
+      }
+
+      function showPermissionPrompt(state, customMessage) {
+        appState.cameraActive = false;
+        appState.cameraUnavailable = state === 'unavailable';
+        applySettingsToUI();
+        if (videoEl) {
+          videoEl.classList.add('hidden');
+        }
+        if (previewBg) {
+          previewBg.classList.remove('hidden');
+        }
+        if (switchCameraBtn) {
+          switchCameraBtn.classList.add('hidden');
+        }
+        if (!permissionCard) return;
+
+        permissionCard.classList.remove('hidden');
+
+        if (state === 'denied') {
+          if (permissionIcon) permissionIcon.textContent = 'no_photography';
+          if (permissionTitle) permissionTitle.textContent = 'Permiso de cámara denegado';
+          if (permissionMessage) {
+            permissionMessage.textContent = customMessage || 'Habilita el permiso de cámara en la configuración de tu navegador e inténtalo de nuevo.';
+          }
+          if (requestCameraBtnLabel) requestCameraBtnLabel.textContent = 'Reintentar';
+          if (statusDot) {
+            statusDot.classList.remove('bg-primary');
+            statusDot.classList.add('bg-error');
+          }
+          if (statusLabel) statusLabel.textContent = 'SIN ACCESO A CÁMARA';
+          if (guidanceIcon) guidanceIcon.textContent = 'videocam_off';
+          if (guidanceText) guidanceText.textContent = 'Permiso denegado • Toca para activar cámara';
+        } else if (state === 'unavailable') {
+          if (permissionIcon) permissionIcon.textContent = 'videocam_off';
+          if (permissionTitle) permissionTitle.textContent = 'Cámara no disponible';
+          if (permissionMessage) {
+            permissionMessage.textContent = customMessage || 'No se detectó una cámara compatible en este dispositivo o contexto.';
+          }
+          if (requestCameraBtnLabel) requestCameraBtnLabel.textContent = 'Reintentar';
+          if (statusLabel) statusLabel.textContent = 'MODO VISTA PREVIA';
+          if (guidanceIcon) guidanceIcon.textContent = 'videocam_off';
+          if (guidanceText) guidanceText.textContent = 'Sin cámara • Modo vista previa activo';
+        } else {
+          if (permissionIcon) permissionIcon.textContent = 'videocam';
+          if (permissionTitle) permissionTitle.textContent = 'Permitir acceso a la cámara';
+          if (permissionMessage) {
+            permissionMessage.textContent = customMessage || 'ScanLens necesita permiso para usar tu cámara y escanear en tiempo real.';
+          }
+          if (requestCameraBtnLabel) requestCameraBtnLabel.textContent = 'Permitir cámara';
+          if (guidanceIcon) guidanceIcon.textContent = 'videocam';
+          if (guidanceText) guidanceText.textContent = 'Toca aquí para activar la cámara';
+        }
+      }
+
+      async function requestCameraPermission() {
+        if (isRequesting) return;
+
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          showPermissionPrompt('unavailable', 'Tu navegador o conexión actual no admite acceso a la cámara (requiere HTTPS).');
+          return;
+        }
+
+        isRequesting = true;
+        if (requestCameraBtn) requestCameraBtn.disabled = true;
+        if (requestCameraBtnLabel) requestCameraBtnLabel.textContent = 'Solicitando...';
+        if (guidanceText) guidanceText.textContent = 'Solicitando permiso de cámara...';
+
+        stopActiveStream();
+
+        try {
+          let stream;
+          try {
+            stream = await navigator.mediaDevices.getUserMedia({
+              video: { facingMode: { ideal: appState.facingMode } },
+              audio: false
+            });
+          } catch (constraintErr) {
+            if (constraintErr && (constraintErr.name === 'OverconstrainedError' || constraintErr.name === 'NotFoundError')) {
+              stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+            } else {
+              throw constraintErr;
+            }
+          }
+          setCameraActiveUI(stream);
+        } catch (err) {
+          const errName = err && err.name ? err.name : '';
+          if (errName === 'NotAllowedError' || errName === 'PermissionDeniedError' || errName === 'SecurityError') {
+            showPermissionPrompt('denied');
+          } else if (errName === 'NotFoundError' || errName === 'DevicesNotFoundError') {
+            showPermissionPrompt('unavailable', 'No se encontró ninguna cámara conectada en este dispositivo.');
+          } else {
+            showPermissionPrompt('unavailable', 'No se pudo iniciar la cámara. Inténtalo de nuevo.');
+          }
+        } finally {
+          isRequesting = false;
+          if (requestCameraBtn) requestCameraBtn.disabled = false;
+        }
+      }
+
+      function renderScanHistory() {
+        const total = appState.scanHistory.length;
+        updateBadges(captureCountBadge, total);
+        updateBadges(historyHudBadge, total);
+
+        if (historyDrawerTitle) {
+          historyDrawerTitle.textContent = total > 0 ? 'Historial de escaneos (' + total + ')' : 'Historial de escaneos';
+        }
+        if (!capturesList) return;
+        if (total === 0) {
+          capturesList.innerHTML = '<p class="text-center font-body-sm text-on-surface-variant py-6">Aún no hay escaneos guardados en el historial.</p>';
+          return;
+        }
+        capturesList.innerHTML = '';
+        appState.scanHistory.forEach((scan, index) => {
+          const card = document.createElement('div');
+          card.className = 'flex items-center gap-3 p-2.5 rounded-2xl bg-surface-container-high/80 border border-outline-variant/30';
+
+          const img = document.createElement('img');
+          img.src = scan.dataUrl;
+          img.alt = 'Escaneo guardado ' + (total - index);
+          img.className = 'w-16 h-16 rounded-xl object-cover shrink-0 bg-surface-container-lowest';
+
+          const info = document.createElement('div');
+          info.className = 'flex flex-col min-w-0 flex-1 gap-0.5';
+
+          const titleRow = document.createElement('div');
+          titleRow.className = 'flex items-center gap-1.5 min-w-0';
+
+          const title = document.createElement('span');
+          title.className = 'font-headline-md text-[13px] font-bold text-on-surface truncate';
+          title.textContent = 'Escaneo #' + (total - index);
+
+          const modeBadge = document.createElement('span');
+          modeBadge.className = 'px-1.5 py-0.5 rounded bg-primary/15 text-primary font-telemetry-sm text-[10px] shrink-0';
+          modeBadge.textContent = scan.visionMode || 'Identificar';
+
+          titleRow.appendChild(title);
+          titleRow.appendChild(modeBadge);
+
+          const meta = document.createElement('span');
+          meta.className = 'font-telemetry-sm text-telemetry-sm text-primary';
+          meta.textContent = scan.width + '×' + scan.height + ' • ' + (scan.zoomLevel || '1x');
+
+          const time = document.createElement('span');
+          time.className = 'font-body-sm text-body-sm text-on-surface-variant';
+          time.textContent = new Date(scan.timestamp).toLocaleString();
+
+          info.appendChild(titleRow);
+          info.appendChild(meta);
+          info.appendChild(time);
+
+          const deleteBtn = document.createElement('button');
+          deleteBtn.type = 'button';
+          deleteBtn.setAttribute('aria-label', 'Eliminar escaneo del historial');
+          deleteBtn.className = 'w-8 h-8 rounded-full bg-surface-container hover:text-error text-on-surface-variant flex items-center justify-center shrink-0 transition-colors';
+          const delIcon = document.createElement('span');
+          delIcon.className = 'material-symbols-outlined text-[18px]';
+          delIcon.textContent = 'delete';
+          deleteBtn.appendChild(delIcon);
+          deleteBtn.addEventListener('click', () => {
+            appState.scanHistory = appState.scanHistory.filter((item) => item.id !== scan.id);
+            appState.capturedFrames = appState.scanHistory.slice();
+            appState.latestCapturedImage = appState.scanHistory[0] || null;
+            persistHistory();
+            renderScanHistory();
+          });
+
+          card.appendChild(img);
+          card.appendChild(info);
+          card.appendChild(deleteBtn);
+          capturesList.appendChild(card);
+        });
+      }
+
+      function openHistoryDrawer() {
+        if (settingsDrawer) settingsDrawer.classList.add('hidden');
+        if (galleryDrawer) galleryDrawer.classList.add('hidden');
+        if (!capturesDrawer) return;
+        renderScanHistory();
+        capturesDrawer.classList.remove('hidden');
+        setActiveNavTab('history');
+      }
+
+      function closeHistoryDrawer() {
+        if (!capturesDrawer) return;
+        capturesDrawer.classList.add('hidden');
+        if (!settingsDrawer || settingsDrawer.classList.contains('hidden')) {
+          setActiveNavTab('scanner');
+        }
+      }
+
+      function openSettingsDrawer() {
+        if (capturesDrawer) capturesDrawer.classList.add('hidden');
+        if (galleryDrawer) galleryDrawer.classList.add('hidden');
+        if (!settingsDrawer) return;
+        applySettingsToUI();
+        settingsDrawer.classList.remove('hidden');
+        setActiveNavTab('settings');
+      }
+
+      function closeSettingsDrawer() {
+        if (!settingsDrawer) return;
+        settingsDrawer.classList.add('hidden');
+        if (!capturesDrawer || capturesDrawer.classList.contains('hidden')) {
+          setActiveNavTab('scanner');
+        }
+      }
+
+      function loadGalleryPermission() {
+        try {
+          appState.galleryPermissionGranted = localStorage.getItem(GALLERY_PERM_KEY) === 'true';
+        } catch (_) {
+          appState.galleryPermissionGranted = false;
+        }
+      }
+
+      function syncGalleryDrawerUI() {
+        if (galleryPermissionCard && galleryWorkspace) {
+          if (appState.galleryPermissionGranted) {
+            galleryPermissionCard.classList.add('hidden');
+            galleryWorkspace.classList.remove('hidden');
+          } else {
+            galleryPermissionCard.classList.remove('hidden');
+            galleryWorkspace.classList.add('hidden');
+          }
+        }
+        if (galleryRecentCount) {
+          galleryRecentCount.textContent = String(appState.scanHistory.length);
+        }
+        if (galleryRecentGrid) {
+          if (appState.scanHistory.length === 0) {
+            galleryRecentGrid.innerHTML = '<p class="col-span-3 text-center font-body-sm text-on-surface-variant py-4">Aún no hay imágenes recientes.</p>';
+          } else {
+            galleryRecentGrid.innerHTML = '';
+            appState.scanHistory.slice(0, 9).forEach((item, idx) => {
+              const tile = document.createElement('button');
+              tile.type = 'button';
+              tile.className = 'relative aspect-square rounded-xl overflow-hidden bg-surface-container-lowest border border-outline-variant/40 hover:border-primary transition-all active:scale-95';
+              const img = document.createElement('img');
+              img.src = item.dataUrl;
+              img.alt = 'Imagen reciente ' + (idx + 1);
+              img.className = 'w-full h-full object-cover';
+              const tag = document.createElement('span');
+              tag.className = 'absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-surface-container-lowest/85 text-primary font-telemetry-sm text-[9px]';
+              tag.textContent = item.source === 'gallery' ? 'Galería' : (item.visionMode || 'Scan');
+              tile.appendChild(img);
+              tile.appendChild(tag);
+              tile.addEventListener('click', () => {
+                setSelectedGalleryImage({
+                  dataUrl: item.dataUrl,
+                  storageDataUrl: item.storageDataUrl || item.dataUrl,
+                  width: item.width || 640,
+                  height: item.height || 480,
+                  name: item.fileName || ('Captura #' + (appState.scanHistory.length - idx))
+                });
+              });
+              galleryRecentGrid.appendChild(tile);
+            });
+          }
+        }
+      }
+
+      function setSelectedGalleryImage(imageInfo) {
+        appState.selectedGalleryImage = imageInfo;
+        if (galleryPreviewImg) galleryPreviewImg.src = imageInfo.dataUrl;
+        if (galleryFileName) galleryFileName.textContent = imageInfo.name || 'Imagen de galería';
+        if (galleryFileMeta) galleryFileMeta.textContent = imageInfo.width + '×' + imageInfo.height + ' • Lista para escanear';
+        if (galleryPreviewBox) galleryPreviewBox.classList.remove('hidden');
+      }
+
+      function openGalleryDrawer() {
+        if (capturesDrawer) capturesDrawer.classList.add('hidden');
+        if (settingsDrawer) settingsDrawer.classList.add('hidden');
+        if (!galleryDrawer) return;
+        syncGalleryDrawerUI();
+        galleryDrawer.classList.remove('hidden');
+      }
+
+      function closeGalleryDrawer() {
+        if (!galleryDrawer) return;
+        galleryDrawer.classList.add('hidden');
+      }
+
+      function handleGalleryFileSelected(file) {
+        if (!file || !file.type.startsWith('image/')) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const rawDataUrl = typeof reader.result === 'string' ? reader.result : '';
+          if (!rawDataUrl) return;
+          const img = new Image();
+          img.onload = () => {
+            const maxDim = 1280;
+            let targetW = img.naturalWidth || 640;
+            let targetH = img.naturalHeight || 480;
+            if (targetW > maxDim || targetH > maxDim) {
+              const ratio = Math.min(maxDim / targetW, maxDim / targetH);
+              targetW = Math.round(targetW * ratio);
+              targetH = Math.round(targetH * ratio);
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = targetW;
+            canvas.height = targetH;
+            const ctx = canvas.getContext('2d');
+            let formattedUrl = rawDataUrl;
+            let storageUrl = rawDataUrl;
+            let rawImageData = null;
+            if (ctx) {
+              ctx.drawImage(img, 0, 0, targetW, targetH);
+              const preferredFormat = appState.settings.captureFormat === 'jpeg' ? 'image/jpeg' : 'image/png';
+              formattedUrl = canvas.toDataURL(preferredFormat, 0.92);
+              storageUrl = canvas.toDataURL('image/jpeg', 0.78);
+              rawImageData = ctx.getImageData(0, 0, targetW, targetH);
+            }
+            setSelectedGalleryImage({
+              dataUrl: formattedUrl,
+              storageDataUrl: storageUrl,
+              imageData: rawImageData,
+              width: targetW,
+              height: targetH,
+              name: file.name || 'Imagen de galería'
+            });
+          };
+          img.src = rawDataUrl;
+        };
+        reader.readAsDataURL(file);
+      }
+
+      function scanImageFromGallery(imageInfo) {
+        if (!imageInfo || !imageInfo.dataUrl) return null;
+        if (appState.settings.hapticsEnabled && navigator.vibrate) {
+          navigator.vibrate([20, 60, 20]);
+        }
+
+        appState.galleryPreviewActive = true;
+        if (previewBg) {
+          previewBg.style.backgroundImage = "url('" + imageInfo.dataUrl + "')";
+          previewBg.classList.remove('hidden');
+        }
+        if (videoEl) {
+          videoEl.classList.add('hidden');
+        }
+        if (permissionCard) {
+          permissionCard.classList.add('hidden');
+        }
+        if (statusLabel) {
+          statusLabel.textContent = 'IMAGEN DE GALERÍA';
+        }
+
+        const record = {
+          id: 'scan-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+          dataUrl: imageInfo.dataUrl,
+          storageDataUrl: imageInfo.storageDataUrl || imageInfo.dataUrl,
+          imageData: imageInfo.imageData || null,
+          width: imageInfo.width || 640,
+          height: imageInfo.height || 480,
+          zoomLevel: appState.zoomLevel,
+          facingMode: 'gallery',
+          visionMode: appState.visionMode,
+          source: 'gallery',
+          fileName: imageInfo.name || 'Galería',
+          timestamp: new Date().toISOString()
+        };
+
+        appState.latestCapturedImage = record;
+        appState.capturedFrames.unshift(record);
+        if (appState.settings.autoSaveHistory) {
+          appState.scanHistory.unshift(record);
+          persistHistory();
+        }
+        if (recentThumb) {
+          recentThumb.src = record.dataUrl;
+        }
+        if (captureFlash) {
+          captureFlash.classList.remove('opacity-0');
+          captureFlash.classList.add('opacity-70');
+          setTimeout(() => {
+            captureFlash.classList.remove('opacity-70');
+            captureFlash.classList.add('opacity-0');
+          }, 140);
+        }
+        if (guidanceIcon) {
+          guidanceIcon.textContent = 'check_circle';
+        }
+        if (guidanceText) {
+          guidanceText.textContent = activeStream
+            ? 'Imagen escaneada • Toca para volver a cámara'
+            : 'Imagen de galería escaneada (' + appState.scanHistory.length + ')';
+        }
+
+        renderScanHistory();
+        syncGalleryDrawerUI();
+        closeGalleryDrawer();
+        return record;
+      }
+
+      function createPreviewFallbackDataUrl() {
+        const canvas = document.createElement('canvas');
+        canvas.width = 640;
+        canvas.height = 480;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return { dataUrl: '', storageDataUrl: '', imageData: null, width: 640, height: 480 };
+        const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+        grad.addColorStop(0, '#0c0e11');
+        grad.addColorStop(1, '#1a2d27');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.strokeStyle = '#6effc3';
+        ctx.lineWidth = 3;
+        ctx.strokeRect(140, 90, 360, 300);
+        ctx.fillStyle = '#6effc3';
+        ctx.font = '600 20px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('ScanLens • ' + appState.visionMode, canvas.width / 2, canvas.height / 2);
+        const preferredFormat = appState.settings.captureFormat === 'jpeg' ? 'image/jpeg' : 'image/png';
+        return {
+          dataUrl: canvas.toDataURL(preferredFormat, 0.9),
+          storageDataUrl: canvas.toDataURL('image/jpeg', 0.75),
+          imageData: ctx.getImageData(0, 0, canvas.width, canvas.height),
+          width: canvas.width,
+          height: canvas.height
+        };
+      }
+
+      function captureFrameFromStream() {
+        if (appState.settings.hapticsEnabled && navigator.vibrate) {
+          navigator.vibrate([20, 60, 20]);
+        }
+
+        const hasLiveVideo = Boolean(activeStream && videoEl && videoEl.videoWidth > 0 && videoEl.videoHeight > 0);
+        if (!hasLiveVideo && !appState.cameraUnavailable && !appState.permissionDismissed) {
+          requestCameraPermission();
+          if (guidanceText) {
+            guidanceText.textContent = 'Activa la cámara para capturar un escaneo';
+          }
+          return null;
+        }
+
+        let dataUrl;
+        let storageDataUrl;
+        let rawImageData;
+        let width;
+        let height;
+
+        if (hasLiveVideo) {
+          const canvas = document.createElement('canvas');
+          canvas.width = videoEl.videoWidth;
+          canvas.height = videoEl.videoHeight;
+          const ctx = canvas.getContext('2d');
+          if (!ctx) return null;
+
+          ctx.drawImage(videoEl, 0, 0, canvas.width, canvas.height);
+          const preferredFormat = appState.settings.captureFormat === 'jpeg' ? 'image/jpeg' : 'image/png';
+          dataUrl = canvas.toDataURL(preferredFormat, 0.92);
+          storageDataUrl = canvas.toDataURL('image/jpeg', 0.78);
+          rawImageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+          width = canvas.width;
+          height = canvas.height;
+        } else {
+          const fallback = createPreviewFallbackDataUrl();
+          dataUrl = fallback.dataUrl;
+          storageDataUrl = fallback.storageDataUrl;
+          rawImageData = fallback.imageData;
+          width = fallback.width;
+          height = fallback.height;
+        }
+
+        const capturedRecord = {
+          id: 'scan-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+          dataUrl: dataUrl,
+          storageDataUrl: storageDataUrl,
+          imageData: rawImageData,
+          width: width,
+          height: height,
+          zoomLevel: appState.zoomLevel,
+          facingMode: appState.facingMode,
+          visionMode: appState.visionMode,
+          source: hasLiveVideo ? 'camera' : 'preview',
+          timestamp: new Date().toISOString()
+        };
+
+        appState.latestCapturedImage = capturedRecord;
+        appState.capturedFrames.unshift(capturedRecord);
+        if (appState.settings.autoSaveHistory) {
+          appState.scanHistory.unshift(capturedRecord);
+          persistHistory();
+        }
+
+        if (recentThumb && dataUrl) {
+          recentThumb.src = dataUrl;
+        }
+
+        if (captureFlash) {
+          captureFlash.classList.remove('opacity-0');
+          captureFlash.classList.add('opacity-70');
+          setTimeout(() => {
+            captureFlash.classList.remove('opacity-70');
+            captureFlash.classList.add('opacity-0');
+          }, 140);
+        }
+
+        if (guidanceIcon) {
+          guidanceIcon.textContent = 'check_circle';
+        }
+        if (guidanceText) {
+          guidanceText.textContent = 'Escaneo guardado en historial (' + appState.scanHistory.length + ')';
+        }
+
+        renderScanHistory();
+        return capturedRecord;
+      }
+
+      visionModeButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mode = btn.getAttribute('data-vision-mode') || 'Identificar';
+          appState.visionMode = mode;
+          visionModeButtons.forEach((item) => {
+            item.classList.remove('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-sm');
+            item.classList.add('text-on-surface-variant');
+          });
+          btn.classList.add('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-sm');
+          btn.classList.remove('text-on-surface-variant');
+        });
+      });
+
+      if (requestCameraBtn) {
+        requestCameraBtn.addEventListener('click', () => {
+          appState.permissionDismissed = false;
+          requestCameraPermission();
+        });
+      }
+
+      if (dismissCameraBtn && permissionCard) {
+        dismissCameraBtn.addEventListener('click', () => {
+          appState.permissionDismissed = true;
+          permissionCard.classList.add('hidden');
+          if (guidanceIcon) guidanceIcon.textContent = 'videocam';
+          if (guidanceText) guidanceText.textContent = 'Vista previa • Toca para activar cámara';
+        });
+      }
+
+      if (guidanceBtn) {
+        guidanceBtn.addEventListener('click', () => {
+          if (appState.galleryPreviewActive && activeStream) {
+            appState.galleryPreviewActive = false;
+            setCameraActiveUI(activeStream);
+            return;
+          }
+          if (!activeStream) {
+            appState.permissionDismissed = false;
+            requestCameraPermission();
+          }
+        });
+      }
+
+      if (switchCameraBtn) {
+        switchCameraBtn.addEventListener('click', () => {
+          appState.galleryPreviewActive = false;
+          appState.facingMode = appState.facingMode === 'environment' ? 'user' : 'environment';
+          requestCameraPermission();
+        });
+      }
+
+      if (captureFrameBtn) {
+        captureFrameBtn.addEventListener('click', () => {
+          if (appState.galleryPreviewActive && appState.selectedGalleryImage) {
+            scanImageFromGallery(appState.selectedGalleryImage);
+            return;
+          }
+          captureFrameFromStream();
+        });
+      }
+
+      if (recentCapturesBtn) {
+        recentCapturesBtn.addEventListener('click', openGalleryDrawer);
+      }
+
+      if (closeGalleryDrawerBtn) {
+        closeGalleryDrawerBtn.addEventListener('click', closeGalleryDrawer);
+      }
+
+      if (cancelGalleryPermBtn) {
+        cancelGalleryPermBtn.addEventListener('click', closeGalleryDrawer);
+      }
+
+      if (galleryDrawer) {
+        galleryDrawer.addEventListener('click', (e) => {
+          if (e.target === galleryDrawer) {
+            closeGalleryDrawer();
+          }
+        });
+      }
+
+      if (grantGalleryBtn) {
+        grantGalleryBtn.addEventListener('click', () => {
+          appState.galleryPermissionGranted = true;
+          try {
+            localStorage.setItem(GALLERY_PERM_KEY, 'true');
+          } catch (_) {}
+          syncGalleryDrawerUI();
+          if (galleryFileInput) {
+            galleryFileInput.click();
+          }
+        });
+      }
+
+      if (uploadGalleryBtn && galleryFileInput) {
+        uploadGalleryBtn.addEventListener('click', () => {
+          galleryFileInput.click();
+        });
+      }
+
+      if (changeGalleryImageBtn && galleryFileInput) {
+        changeGalleryImageBtn.addEventListener('click', () => {
+          galleryFileInput.click();
+        });
+      }
+
+      if (galleryFileInput) {
+        galleryFileInput.addEventListener('change', (e) => {
+          const files = e.target && e.target.files ? e.target.files : null;
+          if (files && files[0]) {
+            handleGalleryFileSelected(files[0]);
+          }
+          galleryFileInput.value = '';
+        });
+      }
+
+      if (scanGalleryImageBtn) {
+        scanGalleryImageBtn.addEventListener('click', () => {
+          if (appState.selectedGalleryImage) {
+            scanImageFromGallery(appState.selectedGalleryImage);
+          }
+        });
+      }
+
+      if (historyHudBtn) {
+        historyHudBtn.addEventListener('click', openHistoryDrawer);
+      }
+
+      if (navHistoryBtn) {
+        navHistoryBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          openHistoryDrawer();
+        });
+      }
+
+      if (navScannerBtn) {
+        navScannerBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          closeHistoryDrawer();
+          closeSettingsDrawer();
+          closeGalleryDrawer();
+        });
+      }
+
+      if (navSettingsBtn) {
+        navSettingsBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          openSettingsDrawer();
+        });
+      }
+
+      if (closeSettingsBtn) {
+        closeSettingsBtn.addEventListener('click', closeSettingsDrawer);
+      }
+
+      if (settingsDrawer) {
+        settingsDrawer.addEventListener('click', (e) => {
+          if (e.target === settingsDrawer) {
+            closeSettingsDrawer();
+          }
+        });
+      }
+
+      if (settingsRequestCameraBtn) {
+        settingsRequestCameraBtn.addEventListener('click', () => {
+          appState.permissionDismissed = false;
+          requestCameraPermission();
+        });
+      }
+
+      if (settingHudGrid) {
+        settingHudGrid.addEventListener('change', () => {
+          appState.settings.showHudGrid = settingHudGrid.checked;
+          persistSettings();
+          applySettingsToUI();
+        });
+      }
+
+      if (settingHaptics) {
+        settingHaptics.addEventListener('change', () => {
+          appState.settings.hapticsEnabled = settingHaptics.checked;
+          persistSettings();
+        });
+      }
+
+      if (settingAutosave) {
+        settingAutosave.addEventListener('change', () => {
+          appState.settings.autoSaveHistory = settingAutosave.checked;
+          persistSettings();
+        });
+      }
+
+      facingSettingButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const facing = btn.getAttribute('data-setting-facing') || 'environment';
+          appState.settings.defaultFacingMode = facing;
+          appState.facingMode = facing;
+          persistSettings();
+          applySettingsToUI();
+          if (activeStream) {
+            requestCameraPermission();
+          }
+        });
+      });
+
+      formatSettingButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const fmt = btn.getAttribute('data-setting-format') || 'png';
+          appState.settings.captureFormat = fmt;
+          persistSettings();
+          applySettingsToUI();
+        });
+      });
+
+      if (resetSettingsBtn) {
+        resetSettingsBtn.addEventListener('click', () => {
+          appState.settings = Object.assign({}, defaultSettings);
+          appState.facingMode = defaultSettings.defaultFacingMode;
+          persistSettings();
+          applySettingsToUI();
+        });
+      }
+
+      if (closeDrawerBtn) {
+        closeDrawerBtn.addEventListener('click', closeHistoryDrawer);
+      }
+
+      if (capturesDrawer) {
+        capturesDrawer.addEventListener('click', (e) => {
+          if (e.target === capturesDrawer) {
+            closeHistoryDrawer();
+          }
+        });
+      }
+
+      if (clearCapturesBtn) {
+        clearCapturesBtn.addEventListener('click', () => {
+          appState.scanHistory = [];
+          appState.capturedFrames = [];
+          appState.latestCapturedImage = null;
+          persistHistory();
+          renderScanHistory();
+          syncGalleryDrawerUI();
+        });
+      }
+
+      async function initCameraPermissions() {
+        if (navigator.permissions && navigator.permissions.query) {
+          try {
+            const status = await navigator.permissions.query({ name: 'camera' });
+            if (status.state === 'granted') {
+              await requestCameraPermission();
+              return;
+            }
+            if (status.state === 'denied') {
+              showPermissionPrompt('denied');
+              return;
+            }
+            showPermissionPrompt('prompt');
+            requestCameraPermission();
+            return;
+          } catch (_) {
+            // Fallback for browsers without camera Permissions API support
+          }
+        }
+        showPermissionPrompt('prompt');
+        requestCameraPermission();
+      }
+
+      loadPersistedSettings();
+      loadGalleryPermission();
+      loadPersistedHistory();
+      renderScanHistory();
+      initCameraPermissions();
+
+      const flashBtn = document.getElementById('flash-toggle');
+      const flashIcon = document.getElementById('flash-icon');
+      const flashModes = [
+        { icon: 'flash_auto', label: 'Automático', torch: false },
+        { icon: 'flash_on', label: 'Encendido', torch: true },
+        { icon: 'flash_off', label: 'Desactivado', torch: false }
+      ];
+      let flashIdx = 0;
+
+      if (flashBtn && flashIcon) {
+        flashBtn.addEventListener('click', async () => {
+          flashIdx = (flashIdx + 1) % flashModes.length;
+          flashIcon.textContent = flashModes[flashIdx].icon;
+          appState.flashMode = flashModes[flashIdx].icon;
+          if (activeStream) {
+            const [track] = activeStream.getVideoTracks();
+            if (track && track.applyConstraints) {
+              try {
+                await track.applyConstraints({ advanced: [{ torch: flashModes[flashIdx].torch }] });
+              } catch (_) {
+                // Torch not supported on this device
+              }
+            }
+          }
+        });
+      }
+
+      const shutter = document.getElementById('shutter-btn');
+      if (shutter) {
+        shutter.addEventListener('click', () => {
+          if (appState.galleryPreviewActive && appState.selectedGalleryImage) {
+            scanImageFromGallery(appState.selectedGalleryImage);
+            return;
+          }
+          captureFrameFromStream();
+        });
+      }
+
+      const zoomBtns = [
+        { el: document.getElementById('zoom-1x'), scaleClass: 'scale-100', label: '1x' },
+        { el: document.getElementById('zoom-2x'), scaleClass: 'scale-150', label: '2x' },
+        { el: document.getElementById('zoom-macro'), scaleClass: 'scale-125', label: 'macro' }
+      ];
+      zoomBtns.forEach(({ el, scaleClass, label }) => {
+        if (!el) return;
+        el.addEventListener('click', () => {
+          appState.zoomLevel = label;
+          zoomBtns.forEach((item) => {
+            if (item.el) {
+              item.el.classList.remove('bg-surface', 'text-primary', 'shadow-sm');
+              item.el.classList.add('text-on-surface-variant');
+            }
+            if (videoEl) videoEl.classList.remove(item.scaleClass);
+            if (previewBg) previewBg.classList.remove(item.scaleClass);
+          });
+          el.classList.add('bg-surface', 'text-primary', 'shadow-sm');
+          el.classList.remove('text-on-surface-variant');
+          if (videoEl) videoEl.classList.add(scaleClass);
+          if (previewBg) previewBg.classList.add(scaleClass);
+        });
+      });
+    })();
+  </script>
+</body></html>

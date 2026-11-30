@@ -1,0 +1,5 @@
+{
+  "name": "Trem",
+  "description": "ScanLens Scanner Vision web application imported from GitHub repository equipo05-alt/Trem.",
+  "requestFramePermissions": ["camera"]
+}
